@@ -62,9 +62,9 @@ def replaceImages(docx_path, images, output_path, log_func=print):
             image_files = [n for n in zin.namelist() if n.startswith("word/media/image")]
             image_files.sort()
 
-            if len(image_files) != 2:
-                log_func(f"[!] {docx_path.name}: số ảnh placeholder trong template khác 2")
-                return
+            # if len(image_files) != 2:
+            #     log_func(f"[!] {docx_path.name}: số ảnh placeholder trong template khác 2")
+            #     return
             
             log_func(f"{docx_path.name}: placeholders = {image_files}")
             log_func(f"   -> {image_files[0]} <= {images['A']}")
